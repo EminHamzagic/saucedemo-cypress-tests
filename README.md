@@ -2,7 +2,7 @@
 
 End-to-end tests for [SauceDemo](https://www.saucedemo.com) written with [Cypress](https://www.cypress.io/) and JavaScript.
 
-![Cypress Tests](https://github.com/<your-username>/saucedemo-cypress-tests/actions/workflows/cypress.yml/badge.svg)
+![Cypress Tests](https://github.com/EminHamzagic/saucedemo-cypress-tests/actions/workflows/cypress.yml/badge.svg)
 
 ## What is tested
 
@@ -78,7 +78,7 @@ Two bugs found while testing as `problem_user` are documented in [BUGS.md](BUGS.
 
 ## Video walkthrough
 
-[Watch the 5-minute walkthrough](https://www.loom.com/share/<your-video-id>)
+[Watch the 5-minute walkthrough](https://www.loom.com/share/5648dc79b9b5484dae1cabd38c6b35d7)
 
 ## What I'd test next
 
