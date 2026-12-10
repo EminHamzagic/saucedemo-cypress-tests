@@ -25,4 +25,4 @@
 **Expected:** Each product shows its own image (e.g. the backpack shows a backpack), as it does for standard_user
 **Actual:** Every product shows the same photo of a dog, regardless of the product name
 
-**Screenshot:** ![bug2](screenshots/bug2.png)
+**Screenshot:** ![bug2](screenshots/bug2.png)asdas
